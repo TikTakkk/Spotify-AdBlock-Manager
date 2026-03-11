@@ -40,7 +40,7 @@ Le code source complet est disponible dans le dossier `src/` pour ceux qui veule
 
 ## 📸 Aperçu
 
-*(Place ton écran ici ! Sur GitHub, modifie ce README et glisse ton image directement à la place de cette phrase)*
+<img width="396" height="599" alt="screen" src="https://github.com/user-attachments/assets/bcac0656-9986-4a2b-9329-c9dcca1357e2" />
 
 L'application agit comme un interrupteur intelligent :
 - **Bouton Vert** : Ajoute la liste noire des serveurs de pub et vide le cache DNS.
@@ -53,3 +53,4 @@ Ce projet est open-source et destiné à aider ceux qui n'ont pas les moyens de 
 N'hésitez pas à partager l'outil, ouvrir une *Issue* si une pub arrive à passer (les serveurs Spotify changent parfois), ou proposer des améliorations via une *Pull Request*.
 
 <p align="center">Made with ❤️ by <b>TikTakkk</b></p>
+
